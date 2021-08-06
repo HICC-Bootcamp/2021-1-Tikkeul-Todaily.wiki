@@ -18,5 +18,5 @@ posts : 게시판 CRUD 및 검색을 위한 테이블
 |title|VARCHAR(100)|not null|글 제목|
 |text|MEDIUMTEXT|not null|글 내용|
 |image|MEDIUMTEXT||이미지 이름|
-|createdAt|DATETIME|not null default now|생성시각|
+|createdAt|DATETIME|not null|생성시각|
 |username|foreign key|not null|글 작성자 ID|
