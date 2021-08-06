@@ -11,12 +11,9 @@ POST /auth/signup
 }
 ```
 **Response `201`**
-```
-{
-    "token": string,
-    "username": string
-}
-```
+
+없음
+
 ## 로그인
 ```
 POST /auth/login
@@ -29,15 +26,11 @@ POST /auth/login
 }
 ```
 **Response `200`**
-```
-{
-    "token": string,
-    "username": string
-}
-```
+
+없음
 
 ***
-**`content` 스키마**
+**`content`**
 ```
 {
     "id": int,          // 글 고유 번호, 메인 화면 게시글 = 1
@@ -48,9 +41,43 @@ POST /auth/login
     "username": string  // 글 작성자 ID, Foreign key
 }
 ```
-## 게시글 목록
+## 메인 화면 글 가져오기
 ```
-GET /posts?username=:username/:year/:month
+메인화면: GET /main/:username
+```
+**Request Data**
+
+없음
+
+**Response `200`**
+```
+{
+    content
+}
+```
+## 메인화면 수정
+```
+메인화면: PUT /main/:username
+```
+**Request Data**
+```
+{
+    "title": string,
+    "text": string,
+    "image": string
+}
+```
+**Response `200`**
+```
+{
+    content
+}
+
+***
+
+## 게시글 목록 가져오기
+```
+GET /posts/:username
 ```
 **Request Data**
 
@@ -62,10 +89,10 @@ GET /posts?username=:username/:year/:month
     [content, content ....]
 }
 ```
-## 메인화면 & 게시글 가져오기
+## 게시글 가져오기
 ```
-메인화면: GET /main?username=:username/:id
-게시글: GET /posts?username=:username/:id
+GET /posts/:username/:id
+id = 글 고유번호
 ```
 **Request Data**
 
@@ -79,7 +106,7 @@ GET /posts?username=:username/:year/:month
 ```
 ## 새 게시글 생성
 ```
-POST /posts?username=:username
+POST /posts
 ```
 **Request Data**
 ```
@@ -95,10 +122,9 @@ POST /posts?username=:username
     content
 }
 ```
-## 메인화면 & 게시글 수정
+## 게시글 수정
 ```
-메인화면: PUT /main?username=:username/1
-게시글: PUT /posts?username=:username/:id
+PUT /posts/:username/:id
 ```
 **Request Data**
 ```
@@ -116,7 +142,7 @@ POST /posts?username=:username
 ```
 ## 게시글 삭제
 ```
-DELETE /posts?username=:username/:id
+DELETE /posts/:username/:id
 ```
 **Request Data**
 
