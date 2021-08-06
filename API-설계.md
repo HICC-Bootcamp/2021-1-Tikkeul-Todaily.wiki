@@ -36,26 +36,6 @@ POST /auth/login
     "username": string
 }
 ```
-## 메인 화면
-```
-GET /main?username=:username
-```
-**Request Data**
-
-없음
-
-**Response Data**
-
-```
-{
-    "id": int,
-    "title": string,
-    "text": string,
-    "image": string,
-    "createdAt": Date,
-    "username": string
-}
-```
 ## 게시글 목록
 ```
 GET /posts?username=:username/:year/:month
@@ -65,7 +45,6 @@ GET /posts?username=:username/:year/:month
 없음
 
 **Response Data**
-
 ```
 {
     {
@@ -77,9 +56,10 @@ GET /posts?username=:username/:year/:month
     ...
 }
 ```
-## 게시글 보기
+## 메인화면 & 게시판 게시글 보기
 ```
-GET /posts?username=:username/:id
+메인화면: GET /main?username=:username/1
+게시글: GET /posts?username=:username/:id
 ```
 **Request Data**
 
@@ -119,9 +99,10 @@ POST /posts?username=:username
     "username": string
 }
 ```
-## 게시글 수정
+## 메인화면 & 게시판 게시글 수정
 ```
-POST /posts?username=:username/:id
+메인화면: PUT /main?username=:username/1
+게시글: PUT /posts?username=:username/:id
 ```
 **Request Data**
 ```
