@@ -7,7 +7,7 @@ users : 회원 관리를 위한 테이블
 |---|-----|---|------|
 |id|INT UNSIGNED|pk, unique, not null, auto increment|회원 고유 번호|
 |username|VARCHAR(20)|not null|회원 ID|
-|password|VARCHAR(244)|not null|회원 비밀번호|
+|password|VARCHAR(255)|not null|회원 비밀번호|
 |e-mail|VARCHAR(50)|not null, unique|회원 e-mail|
 
 ### 게시판 테이블
