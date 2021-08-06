@@ -108,7 +108,7 @@ POST /board?username=:username
     "image": string
 }
 ```
-**Response Data**
+**Response Data `200`**
 ```
 {
     content
@@ -122,7 +122,7 @@ DELETE /board?username=:username/:id
 
 없음
 
-**Response Data**
+**Response Data `204`**
 
 없음
 
