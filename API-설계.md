@@ -50,7 +50,7 @@ POST /auth/login
 ```
 ## 게시글 목록
 ```
-GET /board?username=:username/:year/:month
+GET /posts?username=:username/:year/:month
 ```
 **Request Data**
 
@@ -65,7 +65,7 @@ GET /board?username=:username/:year/:month
 ## 메인화면 & 게시글 가져오기
 ```
 메인화면: GET /main?username=:username/:id
-게시글: GET /board?username=:username/:id
+게시글: GET /posts?username=:username/:id
 ```
 **Request Data**
 
@@ -79,7 +79,7 @@ GET /board?username=:username/:year/:month
 ```
 ## 새 게시글 생성
 ```
-POST /board?username=:username
+POST /posts?username=:username
 ```
 **Request Data**
 ```
@@ -98,7 +98,7 @@ POST /board?username=:username
 ## 메인화면 & 게시글 수정
 ```
 메인화면: PUT /main?username=:username/1
-게시글: PUT /board?username=:username/:id
+게시글: PUT /posts?username=:username/:id
 ```
 **Request Data**
 ```
@@ -116,7 +116,7 @@ POST /board?username=:username
 ```
 ## 게시글 삭제
 ```
-DELETE /board?username=:username/:id
+DELETE /posts?username=:username/:id
 ```
 **Request Data**
 
