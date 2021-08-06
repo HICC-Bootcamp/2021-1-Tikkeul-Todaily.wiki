@@ -36,6 +36,20 @@ POST /auth/login
     "username": string
 }
 ```
+
+***
+
+## post: 게시글 스키마
+```
+{
+    "id": int,          // 글 고유 번호, 메인 화면 게시글 = 1
+    "title": string,    // 글 제목
+    "text": string,     // 글 내용
+    "image": string,    // 이미지 이름
+    "createdAt": Date,  // 생성 시각
+    "username": string  // 글 작성자 ID
+}
+```
 ## 게시글 목록
 ```
 GET /posts?username=:username/:year/:month
@@ -56,9 +70,9 @@ GET /posts?username=:username/:year/:month
     ...
 }
 ```
-## 메인화면 & 게시판 게시글 보기
+## 메인화면 & 게시글 가져오기
 ```
-메인화면: GET /main?username=:username/1
+메인화면: GET /main?username=:username/:id
 게시글: GET /posts?username=:username/:id
 ```
 **Request Data**
@@ -68,12 +82,7 @@ GET /posts?username=:username/:year/:month
 **Response Data**
 ```
 {
-    "id": int,
-    "title": string,
-    "text": string,
-    "image": string,
-    "createdAt": Date,
-    "username": string
+    post
 }
 ```
 ## 새 게시글 생성
@@ -91,15 +100,10 @@ POST /posts?username=:username
 **Response Data**
 ```
 {
-    "id": int,
-    "title": string,
-    "text": string,
-    "image": string,
-    "createdAt": Date,
-    "username": string
+    post
 }
 ```
-## 메인화면 & 게시판 게시글 수정
+## 메인화면 & 게시글 수정
 ```
 메인화면: PUT /main?username=:username/1
 게시글: PUT /posts?username=:username/:id
@@ -115,12 +119,7 @@ POST /posts?username=:username
 **Response Data**
 ```
 {
-    "id": int,
-    "title": string,
-    "text": string,
-    "image": string,
-    "createdAt": Date,
-    "username": string
+    post
 }
 ```
 ## 게시글 삭제
@@ -134,6 +133,9 @@ DELETE /posts?username=:username/:id
 **Response Data**
 
 없음
+
+***
+
 ## 설정 화면
 ```
 GET /settings
