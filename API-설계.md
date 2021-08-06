@@ -30,7 +30,7 @@ POST /auth/login
 없음
 
 ***
-**`content`**
+## `content`
 ```
 {
     "id": int,          // 글 고유 번호, 메인 화면 게시글 = 1
@@ -72,9 +72,7 @@ POST /auth/login
 {
     content
 }
-
-***
-
+```
 ## 게시글 목록 가져오기
 ```
 GET /posts/:username
