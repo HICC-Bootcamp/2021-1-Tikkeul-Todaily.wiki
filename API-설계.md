@@ -10,7 +10,7 @@ POST /auth/signup
     "email": string      // 회원 e-mail
 }
 ```
-**Response Data**
+**Response `201`**
 ```
 {
     "token": string,
@@ -28,7 +28,7 @@ POST /auth/login
     "password": string
 }
 ```
-**Response Data**
+**Response `200`**
 ```
 {
     "token": string,
@@ -71,7 +71,7 @@ GET /board?username=:username/:year/:month
 
 없음
 
-**Response Data `200`**
+**Response `200`**
 ```
 {
     content
@@ -89,7 +89,7 @@ POST /board?username=:username
     "image": string
 }
 ```
-**Response Data `201`**
+**Response `201`**
 ```
 {
     content
@@ -108,7 +108,7 @@ POST /board?username=:username
     "image": string
 }
 ```
-**Response Data `200`**
+**Response `200`**
 ```
 {
     content
@@ -122,7 +122,7 @@ DELETE /board?username=:username/:id
 
 없음
 
-**Response Data `204`**
+**Response `204`**
 
 없음
 
@@ -136,7 +136,7 @@ GET /settings
 
 없음
 
-**Response Data**
+**Response Data `200`**
 ```
 {
     "username": string,
