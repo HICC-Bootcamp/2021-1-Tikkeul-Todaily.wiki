@@ -155,7 +155,7 @@ DELETE /posts?username=:username/:id
 없음
 ## 설정 화면
 ```
-POST /settings
+GET /settings
 ```
 **Request Data**
 
