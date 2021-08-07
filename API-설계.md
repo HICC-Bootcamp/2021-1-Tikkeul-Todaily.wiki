@@ -36,7 +36,7 @@ POST /auth/login
 ## `content`
 ```
 {
-    "id": int,          // 글 고유 번호, 메인 화면 게시글 = 1
+    "id": int,          // 글 고유 번호
     "title": string,    // 글 제목
     "text": string,     // 글 내용
     "image": string,    // 이미지 이름
@@ -46,7 +46,8 @@ POST /auth/login
 ```
 ## 메인 화면 글 가져오기
 ```
-메인화면: GET /main/:username
+메인화면: GET /main/:username/:id
+id = 글 고유번호
 ```
 **Request Data**
 
@@ -60,7 +61,7 @@ POST /auth/login
 ```
 ## 메인화면 수정
 ```
-메인화면: PUT /main/:username
+메인화면: PUT /main/:username/:title
 ```
 **Request Data**
 ```
@@ -93,7 +94,6 @@ GET /posts/:username
 ## 게시글 가져오기
 ```
 GET /posts/:username/:id
-id = 글 고유번호
 ```
 **Request Data**
 
