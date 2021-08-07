@@ -26,9 +26,12 @@ POST /auth/login
 }
 ```
 **Response `200`**
-
-없음
-
+```
+{
+    "username": string,
+    "access_token": string
+}
+```
 ***
 ## `content`
 ```
