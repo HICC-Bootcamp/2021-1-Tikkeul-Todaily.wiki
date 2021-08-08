@@ -46,8 +46,7 @@ POST /auth/login
 ```
 ## 메인 화면 글 가져오기
 ```
-메인화면: GET /main/:username/:id
-id = 글 고유번호
+메인화면: GET /main
 ```
 **Request Data**
 
@@ -59,27 +58,9 @@ id = 글 고유번호
     content
 }
 ```
-## 메인화면 수정
-```
-메인화면: PUT /main/:username/:title
-```
-**Request Data**
-```
-{
-    "title": string,
-    "text": string,
-    "image": string
-}
-```
-**Response `200`**
-```
-{
-    content
-}
-```
 ## 게시글 목록 가져오기
 ```
-GET /posts/:username
+GET /posts
 ```
 **Request Data**
 
@@ -93,7 +74,7 @@ GET /posts/:username
 ```
 ## 게시글 가져오기
 ```
-GET /posts/:username/:id
+GET /posts/:id
 ```
 **Request Data**
 
@@ -125,7 +106,7 @@ POST /posts
 ```
 ## 게시글 수정
 ```
-PUT /posts/:username/:id
+PUT /posts/:id
 ```
 **Request Data**
 ```
@@ -143,7 +124,7 @@ PUT /posts/:username/:id
 ```
 ## 게시글 삭제
 ```
-DELETE /posts/:username/:id
+DELETE /posts/:id
 ```
 **Request Data**
 
