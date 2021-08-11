@@ -1,1 +1,2 @@
-Welcome to the 2021-1-Tikkeul-Todaily wiki!
+- **Node**　v14.17.0 
+- **MySQL**　v8.0.26
