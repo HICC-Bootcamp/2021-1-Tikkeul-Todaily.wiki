@@ -9,6 +9,7 @@ users: 회원 관리를 위한 테이블
 |username|VARCHAR(20)|not null, unique|회원 ID|
 |password|VARCHAR(255)|not null|회원 비밀번호|
 |email|VARCHAR(50)|not null, unique|회원 e-mail|
+|token|VARCHAR(255)||refresh token|
 
 ### 게시글 테이블
 posts: 게시글 CRUD 및 검색을 위한 테이블
