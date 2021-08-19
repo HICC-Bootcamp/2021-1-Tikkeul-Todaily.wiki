@@ -30,7 +30,7 @@ POST /auth/login
 없음
 
 ***
-## `content`
+## `post`
 ```
 {
     "id": int,          // 글 고유 번호
@@ -38,12 +38,13 @@ POST /auth/login
     "text": string,     // 글 내용
     "image": string,    // 이미지 이름
     "created_at": Date, // 생성 시각
+    "token": string,    // refresh token
     "username": string  // 글 작성자 ID, Foreign key
 }
 ```
 ## 메인 화면 글 가져오기
 ```
-메인화면: GET /main
+GET /main
 ```
 **Request Data**
 
@@ -52,7 +53,7 @@ POST /auth/login
 **Response `200`**
 ```
 {
-    content
+    post
 }
 ```
 ## 게시글 목록 가져오기
@@ -66,7 +67,7 @@ GET /posts
 **Response Data `200`**
 ```
 {
-    [content, content ....]
+    post, post ....
 }
 ```
 ## 게시글 가져오기
@@ -80,7 +81,7 @@ GET /posts/:id
 **Response `200`**
 ```
 {
-    content
+    post
 }
 ```
 ## 새 게시글 생성
@@ -96,11 +97,9 @@ POST /posts
 }
 ```
 **Response `201`**
-```
-{
-    content
-}
-```
+
+없음
+
 ## 게시글 수정
 ```
 PUT /posts/:id
@@ -114,11 +113,9 @@ PUT /posts/:id
 }
 ```
 **Response `200`**
-```
-{
-    content
-}
-```
+
+없음
+
 ## 게시글 삭제
 ```
 DELETE /posts/:id
