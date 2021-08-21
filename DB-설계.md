@@ -19,5 +19,5 @@ posts: 게시글 CRUD 및 검색을 위한 테이블
 |title|VARCHAR(100)|not null|글 제목|
 |text|MEDIUMTEXT|not null|글 내용|
 |image|VARCHAR(100)||이미지 이름|
-|created_at|DATETIME|not null|생성 시각|
+|createdAt|DATETIME|not null|생성 시각|
 |username|VARCHAR(20)|fk, not null, ON DELETE CASCADE, ON UPDATE CASCADE|글 작성자 ID|
